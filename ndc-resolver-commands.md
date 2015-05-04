@@ -1,5 +1,3 @@
-# ndc resolver commands
-
 ## 4.0.4
 http://androidxref.com/4.0.4/xref/system/netd/CommandListener.cpp#778
 
